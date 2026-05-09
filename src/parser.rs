@@ -1,9 +1,10 @@
-use crate::lexer::Token;
 use std::collections::VecDeque;
+use crate::lexer::Token;
+use crate::N;
 
 #[derive(Debug, PartialEq, Eq)]
 pub enum Command {
-    N(i32),
+    N(N),
     Add,
     Sub,
     Mul,

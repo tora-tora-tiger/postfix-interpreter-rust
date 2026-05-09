@@ -1,5 +1,8 @@
 mod lexer;
 mod parser;
+mod evaluate;
+
+type N = i32;
 
 fn main() {
     let stdin = std::io::read_to_string(std::io::stdin()).unwrap();

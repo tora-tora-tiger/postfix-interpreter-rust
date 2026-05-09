@@ -1,11 +1,12 @@
 use std::collections::VecDeque;
+use crate::N;
 
 #[derive(Debug, PartialEq, Eq)]
 pub enum Token {
     LeftParen,
     RightParen,
     Postfix,
-    Number(i32),
+    Number(N),
     Add,
     Sub,
     Mul,
@@ -43,8 +44,8 @@ pub fn lex(input: &str) -> VecDeque<Token> {
             "sel" => Token::Sel,
             "nget" => Token::Nget,
             "exec" => Token::Exec,
-            _ if s.parse::<i32>().is_ok() => {
-                let num = s.parse::<i32>().unwrap();
+            _ if s.parse::<N>().is_ok() => {
+                let num = s.parse::<N>().unwrap();
                 Token::Number(num)
             }
             _ => panic!("Unknown token: {}", s),
