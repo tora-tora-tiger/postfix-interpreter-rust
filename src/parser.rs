@@ -23,8 +23,8 @@ pub enum Command {
 
 #[derive(Debug, PartialEq, Eq)]
 pub struct Ast {
-    argc: u32,
-    commands: VecDeque<Command>,
+    pub argc: u32,
+    pub commands: VecDeque<Command>,
 }
 
 fn parse_commands(tokens: &mut VecDeque<Token>) -> VecDeque<Command> {
