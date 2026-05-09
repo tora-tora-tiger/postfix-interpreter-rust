@@ -19,5 +19,5 @@ fn main() {
 
     let result = evaluate::evaluate(ast, std::iter::empty());
     println!("Result:");
-    println!("{:?}", result);
+    println!("{:?}", result.unwrap());
 }
